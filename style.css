@@ -206,6 +206,24 @@ td { color: var(--muted); }
 th a { display: inline-flex; align-items: center; min-height: 2.75rem; margin-block: -.5rem; }
 .availability { margin-top: 1.25rem; color: var(--muted); }
 
+.faq { padding-block: var(--section-space); }
+.faq-list { max-width: 52rem; border-top: 1px solid var(--rule); }
+.faq-item { border-bottom: 1px solid var(--rule); }
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.5rem;
+  padding-block: .875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item[open] .disclosure-icon::after { transform: none; }
+.faq-item p { margin: 0 0 1.25rem; color: var(--muted); max-width: 46rem; }
+
 .site-footer { background: var(--night); color: var(--light); }
 .footer-layout {
   min-height: 7rem;
